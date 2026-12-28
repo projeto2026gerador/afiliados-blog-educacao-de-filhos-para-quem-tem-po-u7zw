@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afiliados-blog-educacao-de-filhos-para-quem-tem-po-u7zw.pages.dev/sitemap-index.xml
