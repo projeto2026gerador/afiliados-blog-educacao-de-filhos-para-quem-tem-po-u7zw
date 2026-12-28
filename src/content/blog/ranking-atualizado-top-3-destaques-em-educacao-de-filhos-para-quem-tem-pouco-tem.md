@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 3 Destaques em Educação de Filhos para Quem Tem Pouco Tempo como escolher"
 description: "Ranking Atualizado: Top 3 Destaques em Educação de Filhos para Quem Tem Pouco Tempo como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-3-destaques-em-educacao-de-filhos-para-quem-tem-pouco-tem.jpg"
+heroImage: "https://images.pexels.com/photos/5088188/pexels-photo-5088188.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizado adaptativo"

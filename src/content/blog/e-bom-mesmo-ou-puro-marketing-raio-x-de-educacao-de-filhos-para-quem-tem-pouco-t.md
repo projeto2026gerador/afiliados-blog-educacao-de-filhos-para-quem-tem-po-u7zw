@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Educação de Filhos para Quem Tem Pouco Tempo como escolher"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Educação de Filhos para Quem Tem Pouco Tempo como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-educacao-de-filhos-para-quem-tem-pouco-t.jpg"
+heroImage: "https://images.pexels.com/photos/6502166/pexels-photo-6502166.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizagem em casa"

@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Educação de Filhos para Quem Tem Pouco Tempo como escolher"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Educação de Filhos para Quem Tem Pouco Tempo como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-educacao-de-filhos-para-quem-tem.jpg"
+heroImage: "https://images.pexels.com/photos/19773956/pexels-photo-19773956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "métodos montessori"

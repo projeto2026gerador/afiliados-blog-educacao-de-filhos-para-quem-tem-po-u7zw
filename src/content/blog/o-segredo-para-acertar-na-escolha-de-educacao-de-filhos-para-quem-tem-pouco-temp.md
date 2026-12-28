@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Educação de Filhos para Quem Tem Pouco Tempo como escolher Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Educação de Filhos para Quem Tem Pouco Tempo como escolher Sem Depender de Vendedor"
 pubDate: "2026-12-28"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-educacao-de-filhos-para-quem-tem-pouco-temp.jpg"
+heroImage: "https://images.pexels.com/photos/16117754/pexels-photo-16117754.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "escolha educacional filhos"
   - "como escolher escolas independentemente vendedores"

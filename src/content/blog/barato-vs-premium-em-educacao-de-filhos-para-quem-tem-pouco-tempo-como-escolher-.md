@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Educação de Filhos para Quem Tem Pouco Tempo como escolher: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Educação de Filhos para Quem Tem Pouco Tempo como escolher: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-educacao-de-filhos-para-quem-tem-pouco-tempo-como-escolher-.jpg"
+heroImage: "https://images.pexels.com/photos/4173206/pexels-photo-4173206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação de filhos"
   - "escolas premium"

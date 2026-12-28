@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Educação de Filhos para Quem Tem Pouco Tempo como escolher Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Educação de Filhos para Quem Tem Pouco Tempo como escolher Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-educacao-de-filhos-para-quem-tem-pouco-tempo-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/5088190/pexels-photo-5088190.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "escola"

@@ -2,7 +2,7 @@
 title: "Manutenção de Educação de Filhos para Quem Tem Pouco Tempo como escolher: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Educação de Filhos para Quem Tem Pouco Tempo como escolher: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-educacao-de-filhos-para-quem-tem-pouco-tempo-como-escolher-cuidado.jpg"
+heroImage: "https://images.pexels.com/photos/23224826/pexels-photo-23224826.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "cuidados básicos"

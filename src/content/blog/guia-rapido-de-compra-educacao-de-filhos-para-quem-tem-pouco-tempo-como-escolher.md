@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo como escolher Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo como escolher Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-educacao-de-filhos-para-quem-tem-pouco-tempo-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/3985075/pexels-photo-3985075.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "rapido"

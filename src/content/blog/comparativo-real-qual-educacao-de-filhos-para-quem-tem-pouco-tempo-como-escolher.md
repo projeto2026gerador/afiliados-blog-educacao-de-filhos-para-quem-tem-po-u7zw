@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Educação de Filhos para Quem Tem Pouco Tempo como escolher Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Educação de Filhos para Quem Tem Pouco Tempo como escolher Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-educacao-de-filhos-para-quem-tem-pouco-tempo-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/12788478/pexels-photo-12788478.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação infantil"
   - "ensino a distância"

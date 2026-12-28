@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Educação de Filhos para Quem Tem Pouco Tempo como escolher na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Educação de Filhos para Quem Tem Pouco Tempo como escolher na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-educacao-de-filhos-para-quem-tem-pouco-tempo-como-escol.jpg"
+heroImage: "https://images.pexels.com/photos/6990431/pexels-photo-6990431.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "apps para crianças"

@@ -2,7 +2,7 @@
 title: "5 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo como escolher Precisa Ter"
 description: "5 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo como escolher Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/5-recursos-indispensaveis-que-todo-bom-educacao-de-filhos-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/8922399/pexels-photo-8922399.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação dos filhos"
   - "aprendizagem remota"

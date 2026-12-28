@@ -2,7 +2,7 @@
 title: "Iniciante em Educação de Filhos para Quem Tem Pouco Tempo como escolher? Comece por Este Roteiro Simples"
 description: "Iniciante em Educação de Filhos para Quem Tem Pouco Tempo como escolher? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-educacao-de-filhos-para-quem-tem-pouco-tempo-como-escolher-comece-p.jpg"
+heroImage: "https://images.pexels.com/photos/3985026/pexels-photo-3985026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "homeschooling"
