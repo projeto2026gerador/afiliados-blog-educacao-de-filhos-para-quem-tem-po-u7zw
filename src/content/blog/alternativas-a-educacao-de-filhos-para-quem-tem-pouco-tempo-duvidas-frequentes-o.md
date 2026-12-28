@@ -2,7 +2,7 @@
 title: "Alternativas a Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-frequentes-o.jpg"
+heroImage: "https://images.pexels.com/photos/5654263/pexels-photo-5654263.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil em casa"
   - "alternativas econômicas para educar filhos"

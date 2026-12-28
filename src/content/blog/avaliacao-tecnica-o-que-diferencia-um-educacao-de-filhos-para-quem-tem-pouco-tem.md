@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Comum de um Profissional"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-educacao-de-filhos-para-quem-tem-pouco-tem.jpg"
+heroImage: "https://images.pexels.com/photos/7539624/pexels-photo-7539624.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação dos filhos"
   - "opções econômicas"

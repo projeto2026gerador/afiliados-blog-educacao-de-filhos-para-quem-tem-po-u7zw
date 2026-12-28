@@ -2,7 +2,7 @@
 title: "Prós e Contras de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes: A Verdade Sem Enrolação"
 description: "Prós e Contras de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/5088189/pexels-photo-5088189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação infantil"
   - "tutoria online"

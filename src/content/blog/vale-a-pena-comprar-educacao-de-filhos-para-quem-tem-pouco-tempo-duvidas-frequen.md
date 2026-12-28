@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes em 2026? Análise Sincera"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-a-pena-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/6995142/pexels-photo-6995142.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "tutoria online"

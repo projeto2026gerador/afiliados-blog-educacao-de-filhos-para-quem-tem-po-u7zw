@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 9 Opções de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 9 Opções de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-9-opcoes-de-educacao-de-filhos-para-quem-tem-pouco-tempo.jpg"
+heroImage: "https://images.pexels.com/photos/5088189/pexels-photo-5088189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "escola particular"

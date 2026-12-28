@@ -2,7 +2,7 @@
 title: "Manutenção de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-frequentes-cu.jpg"
+heroImage: "https://images.pexels.com/photos/8798751/pexels-photo-8798751.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "homeschooling"
   - "escola online"

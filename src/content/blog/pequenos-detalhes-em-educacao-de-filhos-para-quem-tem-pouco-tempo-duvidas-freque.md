@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/6668316/pexels-photo-6668316.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "tempo livre para pais"

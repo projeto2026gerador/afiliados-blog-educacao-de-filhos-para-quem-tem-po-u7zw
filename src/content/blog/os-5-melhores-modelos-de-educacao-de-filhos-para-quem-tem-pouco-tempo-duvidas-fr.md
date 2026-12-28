@@ -2,7 +2,7 @@
 title: "Os 5 Melhores Modelos de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes com Ótimo Custo-Benefício"
 description: "Os 5 Melhores Modelos de Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-5-melhores-modelos-de-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-fr.jpg"
+heroImage: "https://images.pexels.com/photos/39191139/pexels-photo-39191139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação parental"
   - "métodos educacionais"

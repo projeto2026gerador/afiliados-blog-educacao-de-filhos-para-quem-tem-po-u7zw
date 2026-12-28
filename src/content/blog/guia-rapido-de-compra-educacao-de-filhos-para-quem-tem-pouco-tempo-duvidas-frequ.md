@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Bom e Barato Existe?"
 description: "Descubra as melhores opções em educação para filhos com pouco tempo e orçamento limitado. Neste guia completo, você encontrará dicas valiosas sobre o que comprar sem comprometer a qualidade."
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/9705824/pexels-photo-9705824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação para crianças"
   - "plataformas de aprendizagem online"

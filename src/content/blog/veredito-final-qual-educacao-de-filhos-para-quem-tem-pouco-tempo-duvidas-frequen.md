@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Educação de Filhos para Quem Tem Pouco Tempo dúvidas frequentes Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-28"
-heroImage: "/images/veredito-final-qual-educacao-de-filhos-para-quem-tem-pouco-tempo-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/3975597/pexels-photo-3975597.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação infantil"
   - "métodos de ensino"
