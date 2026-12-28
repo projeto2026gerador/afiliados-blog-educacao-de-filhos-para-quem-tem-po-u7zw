@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções Sem Confusão"
 description: "Como Comparar Especificações de Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções Sem Confusão"
 pubDate: "2026-12-28"
-heroImage: "/images/como-comparar-especificacoes-de-educacao-de-filhos-para-quem-tem-pouco-tempo-pro.jpg"
+heroImage: "https://images.pexels.com/photos/4173118/pexels-photo-4173118.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "ensino fundamental"

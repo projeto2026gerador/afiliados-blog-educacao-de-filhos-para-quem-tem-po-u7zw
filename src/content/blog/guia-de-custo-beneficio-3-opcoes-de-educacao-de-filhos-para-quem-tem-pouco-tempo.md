@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 3 Opções de Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 3 Opções de Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-3-opcoes-de-educacao-de-filhos-para-quem-tem-pouco-tempo.jpg"
+heroImage: "https://images.pexels.com/photos/8121127/pexels-photo-8121127.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação de qualidade"
   - "custo-benefício"

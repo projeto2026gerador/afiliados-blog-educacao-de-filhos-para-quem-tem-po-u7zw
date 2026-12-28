@@ -2,7 +2,7 @@
 title: "Quanto Custa Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-educacao-de-filhos-para-quem-tem-pouco-tempo-problemas-e-solucoes-h.jpg"
+heroImage: "https://images.pexels.com/photos/39190805/pexels-photo-39190805.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "escolas públicas"

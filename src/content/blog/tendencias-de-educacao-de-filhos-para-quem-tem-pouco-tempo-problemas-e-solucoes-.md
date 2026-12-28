@@ -2,7 +2,7 @@
 title: "Tendências de Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-educacao-de-filhos-para-quem-tem-pouco-tempo-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/4173206/pexels-photo-4173206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "modelos educacionais"

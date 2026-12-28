@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções? Descubra se Serve para Você"
 description: "Descubra se a educação para pais com pouco tempo é adequada e quais são as melhores opções disponíveis no mercado."
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-educacao-de-filhos-para-quem-tem-pouco-tempo-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/17929916/pexels-photo-17929916.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "pais ocupados"

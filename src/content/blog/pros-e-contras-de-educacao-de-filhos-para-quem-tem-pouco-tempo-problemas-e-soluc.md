@@ -2,7 +2,7 @@
 title: "Prós e Contras de Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções: A Verdade Sem Enrolação"
 description: "Descubra os prós e contras da educação dos filhos quando o tempo é escasso. Conheça soluções eficazes sem enrolação."
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-educacao-de-filhos-para-quem-tem-pouco-tempo-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/6990433/pexels-photo-6990433.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "soluções educacionais"

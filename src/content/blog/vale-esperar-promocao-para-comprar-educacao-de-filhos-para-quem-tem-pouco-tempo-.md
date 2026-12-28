@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções em 2026?"
 description: "Vale Esperar Promoção para Comprar Educação de Filhos para Quem Tem Pouco Tempo problemas e soluções em 2026?"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-.jpg"
+heroImage: "https://images.pexels.com/photos/5088189/pexels-photo-5088189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "promoção"
