@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Educação de Filhos para Quem Tem Pouco Tempo melhores marcas na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Educação de Filhos para Quem Tem Pouco Tempo melhores marcas na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-educacao-de-filhos-para-quem-tem-pouco-tempo-melhores-m.jpg"
+heroImage: "https://images.pexels.com/photos/4173118/pexels-photo-4173118.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aplicativos educacionais para crianças"

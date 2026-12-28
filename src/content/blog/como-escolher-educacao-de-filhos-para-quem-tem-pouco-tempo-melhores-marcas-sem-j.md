@@ -2,7 +2,7 @@
 title: "Como Escolher Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-educacao-de-filhos-para-quem-tem-pouco-tempo-melhores-marcas-sem-j.jpg"
+heroImage: "https://images.pexels.com/photos/18026388/pexels-photo-18026388.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "escolher"

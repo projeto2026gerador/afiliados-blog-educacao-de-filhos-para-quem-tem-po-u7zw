@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Sem Confusão"
 description: "Como Comparar Especificações de Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Sem Confusão"
 pubDate: "2026-12-28"
-heroImage: "/images/como-comparar-especificacoes-de-educacao-de-filhos-para-quem-tem-pouco-tempo-mel.jpg"
+heroImage: "https://images.pexels.com/photos/5088188/pexels-photo-5088188.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação à distância"
   - "escola tradicional"

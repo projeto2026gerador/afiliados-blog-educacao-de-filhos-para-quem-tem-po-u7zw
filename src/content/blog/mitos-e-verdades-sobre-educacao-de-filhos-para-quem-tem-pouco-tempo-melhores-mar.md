@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Educação de Filhos para Quem Tem Pouco Tempo melhores marcas que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Educação de Filhos para Quem Tem Pouco Tempo melhores marcas que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-educacao-de-filhos-para-quem-tem-pouco-tempo-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/6990428/pexels-photo-6990428.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação infantil"
   - "produtos educacionais"

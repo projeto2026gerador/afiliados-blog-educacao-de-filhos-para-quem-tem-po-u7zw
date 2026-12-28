@@ -2,7 +2,7 @@
 title: "Quanto Custa Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-educacao-de-filhos-para-quem-tem-pouco-tempo-melhores-marcas-hoje-e.jpg"
+heroImage: "https://images.pexels.com/photos/5632400/pexels-photo-5632400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil digital"
   - "plataformas educativas digitais"

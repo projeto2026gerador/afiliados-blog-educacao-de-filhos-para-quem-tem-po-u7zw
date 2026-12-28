@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-28"
-heroImage: "/images/veredito-final-qual-educacao-de-filhos-para-quem-tem-pouco-tempo-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/36844896/pexels-photo-36844896.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "métodos montessori"

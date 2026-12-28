@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 5 Opções de Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 5 Opções de Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-5-opcoes-de-educacao-de-filhos-para-quem-tem-pouco-tempo.jpg"
+heroImage: "https://images.pexels.com/photos/4473980/pexels-photo-4473980.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "custo"

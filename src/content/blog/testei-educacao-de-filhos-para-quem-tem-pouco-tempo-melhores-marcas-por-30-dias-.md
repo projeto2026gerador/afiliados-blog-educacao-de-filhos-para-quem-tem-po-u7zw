@@ -2,7 +2,7 @@
 title: "Testei Educação de Filhos para Quem Tem Pouco Tempo melhores marcas por 30 Dias: O Que Realmente Importa"
 description: "Testei Educação de Filhos para Quem Tem Pouco Tempo melhores marcas por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-educacao-de-filhos-para-quem-tem-pouco-tempo-melhores-marcas-por-30-dias-.jpg"
+heroImage: "https://images.pexels.com/photos/8423093/pexels-photo-8423093.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "programas educacionais online"

@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Educação de Filhos para Quem Tem Pouco Tempo melhores marcas Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-educacao-de-filhos-para-quem-tem-pouco-tempo-melhores-marc.jpg"
+heroImage: "https://images.pexels.com/photos/27176483/pexels-photo-27176483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "materiais educativos"
