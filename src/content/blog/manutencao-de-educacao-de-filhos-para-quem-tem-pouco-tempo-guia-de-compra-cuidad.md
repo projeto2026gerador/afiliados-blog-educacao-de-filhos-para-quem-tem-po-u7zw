@@ -2,7 +2,7 @@
 title: "Manutenção de Educação de Filhos para Quem Tem Pouco Tempo guia de compra: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Educação de Filhos para Quem Tem Pouco Tempo guia de compra: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-educacao-de-filhos-para-quem-tem-pouco-tempo-guia-de-compra-cuidad.jpg"
+heroImage: "https://images.pexels.com/photos/7854090/pexels-photo-7854090.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção de educação"
   - "poucos tempos"

@@ -2,7 +2,7 @@
 title: "3 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo guia de compra Precisa Ter"
 description: "3 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo guia de compra Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/3-recursos-indispensaveis-que-todo-bom-educacao-de-filhos-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/6994159/pexels-photo-6994159.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "recursos educacionais para pais ocupados"

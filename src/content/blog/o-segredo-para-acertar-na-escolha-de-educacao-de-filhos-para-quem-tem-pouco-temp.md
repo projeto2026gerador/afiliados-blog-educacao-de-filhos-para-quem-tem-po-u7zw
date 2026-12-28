@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Educação de Filhos para Quem Tem Pouco Tempo guia de compra Sem Depender de Vendedor"
 description: "Descubra o segredo para escolher a melhor educação para seus filhos sem depender de vendedores e com pouco tempo. Compare as melhores opções do mercado e tire suas dúvidas sobre educação à distância."
 pubDate: "2026-12-28"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-educacao-de-filhos-para-quem-tem-pouco-temp.jpg"
+heroImage: "https://images.pexels.com/photos/3985082/pexels-photo-3985082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação a distância"
   - "programas educacionais"

@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Educação de Filhos para Quem Tem Pouco Tempo guia de compra: 3 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Educação de Filhos para Quem Tem Pouco Tempo guia de compra: 3 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-guia-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/3985064/pexels-photo-3985064.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "matrícula escolar"

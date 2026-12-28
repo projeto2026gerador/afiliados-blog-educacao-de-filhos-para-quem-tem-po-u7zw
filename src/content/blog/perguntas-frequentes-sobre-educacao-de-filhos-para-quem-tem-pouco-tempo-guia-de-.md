@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Educação de Filhos para Quem Tem Pouco Tempo guia de compra Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Educação de Filhos para Quem Tem Pouco Tempo guia de compra Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-educacao-de-filhos-para-quem-tem-pouco-tempo-guia-de-.jpg"
+heroImage: "https://images.pexels.com/photos/9127126/pexels-photo-9127126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação de crianças"
   - "gerenciamento do tempo para pais"

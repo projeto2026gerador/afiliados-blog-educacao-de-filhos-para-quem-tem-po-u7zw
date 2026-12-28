@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Educação de Filhos para Quem Tem Pouco Tempo guia de compra Depois de Poucos Meses?"
 description: "Descubra por que tantos pais estão mudando para novas formas de educação dos filhos em pouco tempo. Saiba como escolher o melhor método com nosso guia detalhado e comparativo."
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-educacao-de-filhos-para-quem-tem-pouco-tempo-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/3985097/pexels-photo-3985097.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "métodos educacionais"

@@ -2,7 +2,7 @@
 title: "Qual Marca de Educação de Filhos para Quem Tem Pouco Tempo guia de compra Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Educação de Filhos para Quem Tem Pouco Tempo guia de compra Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-marca-de-educacao-de-filhos-para-quem-tem-pouco-tempo-guia-de-compra-tem-me.jpg"
+heroImage: "https://images.pexels.com/photos/6994169/pexels-photo-6994169.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "programas educacionais"

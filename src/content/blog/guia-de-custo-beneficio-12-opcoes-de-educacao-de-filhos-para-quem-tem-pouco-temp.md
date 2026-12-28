@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 12 Opções de Educação de Filhos para Quem Tem Pouco Tempo guia de compra Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 12 Opções de Educação de Filhos para Quem Tem Pouco Tempo guia de compra Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-12-opcoes-de-educacao-de-filhos-para-quem-tem-pouco-temp.jpg"
+heroImage: "https://images.pexels.com/photos/36713059/pexels-photo-36713059.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "tutoria online"

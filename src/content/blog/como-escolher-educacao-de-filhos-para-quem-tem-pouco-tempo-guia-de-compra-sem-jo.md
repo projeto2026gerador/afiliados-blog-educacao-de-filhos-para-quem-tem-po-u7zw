@@ -2,7 +2,7 @@
 title: "Como Escolher Educação de Filhos para Quem Tem Pouco Tempo guia de compra Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Educação de Filhos para Quem Tem Pouco Tempo guia de compra Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-educacao-de-filhos-para-quem-tem-pouco-tempo-guia-de-compra-sem-jo.jpg"
+heroImage: "https://images.pexels.com/photos/31152800/pexels-photo-31152800.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "homeschooling"
