@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Educação de Filhos para Quem Tem Pouco Tempo erros comuns com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Educação de Filhos para Quem Tem Pouco Tempo erros comuns com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-9-melhores-modelos-de-educacao-de-filhos-para-quem-tem-pouco-tempo-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/4173332/pexels-photo-4173332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educaçao de filhos"
   - "aprendizado acelerado"

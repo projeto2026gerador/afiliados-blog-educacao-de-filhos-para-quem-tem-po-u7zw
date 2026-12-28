@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Educação de Filhos para Quem Tem Pouco Tempo erros comuns: 8 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Educação de Filhos para Quem Tem Pouco Tempo erros comuns: 8 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/9127126/pexels-photo-9127126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação infantil"
   - "soluções educacionais"

@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Educação de Filhos para Quem Tem Pouco Tempo erros comuns para Quem Tem Pressa"
 description: "Manual Descomplicado de Educação de Filhos para Quem Tem Pouco Tempo erros comuns para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-educacao-de-filhos-para-quem-tem-pouco-tempo-erros-comun.jpg"
+heroImage: "https://images.pexels.com/photos/26609331/pexels-photo-26609331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "desenvolvimento emocional"

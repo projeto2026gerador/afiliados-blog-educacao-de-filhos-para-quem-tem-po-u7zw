@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Educação de Filhos para Quem Tem Pouco Tempo erros comuns"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Educação de Filhos para Quem Tem Pouco Tempo erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-educacao-de-filhos-para-quem-tem-po.jpg"
+heroImage: "https://images.pexels.com/photos/3985032/pexels-photo-3985032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação Infantil"
   - "Programas Educativos"

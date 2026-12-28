@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Educação de Filhos para Quem Tem Pouco Tempo erros comuns em 2026? Análise Sincera"
 description: "Descubra os benefícios e desafios da educação dos filhos quando você tem pouco tempo. Nossa análise honesta ajuda a evitar erros comuns em 2026."
 pubDate: "2026-12-28"
-heroImage: "/images/vale-a-pena-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-erros-comuns-em.jpg"
+heroImage: "https://images.pexels.com/photos/6994171/pexels-photo-6994171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação dos Filhos"
   - "Aulas Particulares"

@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Educação de Filhos para Quem Tem Pouco Tempo erros comuns Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Educação de Filhos para Quem Tem Pouco Tempo erros comuns Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-educacao-de-filhos-para-quem-tem-pouco-tempo-erros-co.jpg"
+heroImage: "https://images.pexels.com/photos/16117754/pexels-photo-16117754.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação de filhos"
   - "métodos educacionais"

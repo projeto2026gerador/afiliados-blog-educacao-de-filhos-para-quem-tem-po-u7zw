@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Educação de Filhos para Quem Tem Pouco Tempo erros comuns Entrega Mais pelo Preço?"
 description: "Descubra o melhor programa educacional para filhos com pouca disponibilidade de tempo. Saiba quais são os erros a evitar e as opções que realmente entregam mais pelo preço."
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-educacao-de-filhos-para-quem-tem-pouco-tempo-erros-comuns-.jpg"
+heroImage: "https://images.pexels.com/photos/19773927/pexels-photo-19773927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação à distância"
   - "homeschooling"

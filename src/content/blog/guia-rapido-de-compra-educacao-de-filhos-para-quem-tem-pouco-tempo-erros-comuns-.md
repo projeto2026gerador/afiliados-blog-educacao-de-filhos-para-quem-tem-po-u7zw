@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo erros comuns Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo erros comuns Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-educacao-de-filhos-para-quem-tem-pouco-tempo-erros-comuns-.jpg"
+heroImage: "https://images.pexels.com/photos/6994166/pexels-photo-6994166.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "rapido"

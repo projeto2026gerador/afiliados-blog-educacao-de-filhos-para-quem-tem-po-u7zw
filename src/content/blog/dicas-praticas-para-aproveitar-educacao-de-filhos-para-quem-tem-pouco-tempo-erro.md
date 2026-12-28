@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Educação de Filhos para Quem Tem Pouco Tempo erros comuns por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Educação de Filhos para Quem Tem Pouco Tempo erros comuns por Muito Mais Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-educacao-de-filhos-para-quem-tem-pouco-tempo-erro.jpg"
+heroImage: "https://images.pexels.com/photos/36698020/pexels-photo-36698020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "atividades para crianças"

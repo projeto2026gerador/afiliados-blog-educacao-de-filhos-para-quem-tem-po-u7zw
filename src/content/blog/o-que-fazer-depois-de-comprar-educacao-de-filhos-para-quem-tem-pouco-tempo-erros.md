@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Educação de Filhos para Quem Tem Pouco Tempo erros comuns: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Educação de Filhos para Quem Tem Pouco Tempo erros comuns: Primeiros Ajustes"
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-erros.jpg"
+heroImage: "https://images.pexels.com/photos/3985078/pexels-photo-3985078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizagem remota"

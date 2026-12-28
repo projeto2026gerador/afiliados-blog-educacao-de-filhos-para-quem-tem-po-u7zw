@@ -2,7 +2,7 @@
 title: "9 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo erros comuns Precisa Ter"
 description: "9 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo erros comuns Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/9-recursos-indispensaveis-que-todo-bom-educacao-de-filhos-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/5088191/pexels-photo-5088191.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação online"
   - "plataformas educacionais"
