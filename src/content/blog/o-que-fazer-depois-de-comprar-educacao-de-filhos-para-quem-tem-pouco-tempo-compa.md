@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Educação de Filhos para Quem Tem Pouco Tempo comparativos: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Educação de Filhos para Quem Tem Pouco Tempo comparativos: Primeiros Ajustes"
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-compa.jpg"
+heroImage: "https://images.pexels.com/photos/8770571/pexels-photo-8770571.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cursos de educação para pais"
   - "melhores programas online de ensino parental"

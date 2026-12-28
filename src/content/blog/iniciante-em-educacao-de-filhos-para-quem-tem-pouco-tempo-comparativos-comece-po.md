@@ -2,7 +2,7 @@
 title: "Iniciante em Educação de Filhos para Quem Tem Pouco Tempo comparativos? Comece por Este Roteiro Simples"
 description: "Descubra o melhor roteiro para iniciantes em educação infantil com pouco tempo. Conheça os critérios práticos e as melhores opções do mercado."
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-educacao-de-filhos-para-quem-tem-pouco-tempo-comparativos-comece-po.jpg"
+heroImage: "https://images.pexels.com/photos/8188712/pexels-photo-8188712.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação Infantil"
   - "Roteiro Educacional Para Iniciantes"

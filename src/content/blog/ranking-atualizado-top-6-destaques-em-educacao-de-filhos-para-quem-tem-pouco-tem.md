@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 6 Destaques em Educação de Filhos para Quem Tem Pouco Tempo comparativos"
 description: "Descubra as melhores soluções educacionais para pais ocupados. Este ranking atualizado apresenta os 6 destaque em educação infantil que economizam tempo e promovem o aprendizado dos seus filhos."
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-6-destaques-em-educacao-de-filhos-para-quem-tem-pouco-tem.jpg"
+heroImage: "https://images.pexels.com/photos/5088175/pexels-photo-5088175.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "soluções para pais ocupados"

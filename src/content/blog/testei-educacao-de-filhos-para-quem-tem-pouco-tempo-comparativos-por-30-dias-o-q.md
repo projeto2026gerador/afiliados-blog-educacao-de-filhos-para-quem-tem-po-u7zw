@@ -2,7 +2,7 @@
 title: "Testei Educação de Filhos para Quem Tem Pouco Tempo comparativos por 30 Dias: O Que Realmente Importa"
 description: "Descubra os melhores programas para educação dos filhos em pouco tempo após um mês de teste comparativo. Conheça as vantagens e desvantagens reais."
 pubDate: "2026-12-28"
-heroImage: "/images/testei-educacao-de-filhos-para-quem-tem-pouco-tempo-comparativos-por-30-dias-o-q.jpg"
+heroImage: "https://images.pexels.com/photos/32218635/pexels-photo-32218635.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "testei"
   - "educacao"

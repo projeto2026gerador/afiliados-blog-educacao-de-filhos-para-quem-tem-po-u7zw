@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Educação de Filhos para Quem Tem Pouco Tempo comparativos: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Educação de Filhos para Quem Tem Pouco Tempo comparativos: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-educacao-de-filhos-para-quem-tem-pouco-tempo-comparativos-o-q.jpg"
+heroImage: "https://images.pexels.com/photos/7641352/pexels-photo-7641352.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação Doméstica"
   - "Metodologias Educativas"

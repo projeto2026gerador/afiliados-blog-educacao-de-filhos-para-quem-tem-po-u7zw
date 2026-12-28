@@ -2,7 +2,7 @@
 title: "Tendências de Educação de Filhos para Quem Tem Pouco Tempo comparativos em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Educação de Filhos para Quem Tem Pouco Tempo comparativos em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-educacao-de-filhos-para-quem-tem-pouco-tempo-comparativos-em-2026-.jpg"
+heroImage: "https://images.pexels.com/photos/4173332/pexels-photo-4173332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "escola presencial"

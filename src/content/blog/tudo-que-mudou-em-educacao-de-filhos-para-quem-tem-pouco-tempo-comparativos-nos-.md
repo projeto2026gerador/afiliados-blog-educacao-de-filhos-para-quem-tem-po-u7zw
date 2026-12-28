@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Educação de Filhos para Quem Tem Pouco Tempo comparativos Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Educação de Filhos para Quem Tem Pouco Tempo comparativos Nos Últimos Meses [2026]"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-que-mudou-em-educacao-de-filhos-para-quem-tem-pouco-tempo-comparativos-nos-.jpg"
+heroImage: "https://images.pexels.com/photos/6482214/pexels-photo-6482214.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação de Filhos"
   - "Tecnologia na Educação"

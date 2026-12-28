@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Educação de Filhos para Quem Tem Pouco Tempo comparativos? Descubra se Serve para Você"
 description: "Para Quem É Indicado Educação de Filhos para Quem Tem Pouco Tempo comparativos? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-educacao-de-filhos-para-quem-tem-pouco-tempo-comparativos-d.jpg"
+heroImage: "https://images.pexels.com/photos/4545990/pexels-photo-4545990.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizado em casa"

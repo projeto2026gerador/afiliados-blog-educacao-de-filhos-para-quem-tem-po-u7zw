@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Educação de Filhos para Quem Tem Pouco Tempo comparativos Sem Confusão"
 description: "Como Comparar Especificações de Educação de Filhos para Quem Tem Pouco Tempo comparativos Sem Confusão"
 pubDate: "2026-12-28"
-heroImage: "/images/como-comparar-especificacoes-de-educacao-de-filhos-para-quem-tem-pouco-tempo-com.jpg"
+heroImage: "https://images.pexels.com/photos/5088189/pexels-photo-5088189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação dos filhos"
   - "homeschooling"

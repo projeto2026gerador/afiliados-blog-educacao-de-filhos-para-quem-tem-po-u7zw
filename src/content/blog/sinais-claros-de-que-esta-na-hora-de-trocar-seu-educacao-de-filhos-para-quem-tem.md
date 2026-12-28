@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Educação de Filhos para Quem Tem Pouco Tempo comparativos"
 description: "Saiba quando é hora de mudar sua educação infantil para uma que se adapta melhor ao seu estilo e às necessidades do seu filho. Veja nossas dicas práticas e objetivas."
 pubDate: "2026-12-28"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-educacao-de-filhos-para-quem-tem.jpg"
+heroImage: "https://images.pexels.com/photos/7505098/pexels-photo-7505098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "flexibilidade horário escola"
