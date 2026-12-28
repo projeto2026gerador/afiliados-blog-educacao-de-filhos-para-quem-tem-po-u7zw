@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Educação de Filhos para Quem Tem Pouco Tempo vale a pena? Descubra se Serve para Você"
 description: "Para Quem É Indicado Educação de Filhos para Quem Tem Pouco Tempo vale a pena? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-educacao-de-filhos-para-quem-tem-pouco-tempo-vale-a-pena-de.jpg"
+heroImage: "https://images.pexels.com/photos/40018572/pexels-photo-40018572.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "tempo livre pais"

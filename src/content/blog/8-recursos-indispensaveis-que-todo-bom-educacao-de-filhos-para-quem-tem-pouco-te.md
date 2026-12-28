@@ -2,7 +2,7 @@
 title: "8 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo vale a pena Precisa Ter"
 description: "8 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo vale a pena Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/8-recursos-indispensaveis-que-todo-bom-educacao-de-filhos-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/3859917/pexels-photo-3859917.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil online"
   - "aplicativos para crianças"

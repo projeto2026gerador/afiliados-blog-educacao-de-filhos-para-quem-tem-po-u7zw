@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Educação de Filhos para Quem Tem Pouco Tempo vale a pena Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Educação de Filhos para Quem Tem Pouco Tempo vale a pena Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-educacao-de-filhos-para-quem-tem-pouco-tempo-vale-a-pena-e.jpg"
+heroImage: "https://images.pexels.com/photos/5088193/pexels-photo-5088193.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "real"

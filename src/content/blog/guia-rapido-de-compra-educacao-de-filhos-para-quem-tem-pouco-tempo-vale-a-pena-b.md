@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo vale a pena Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo vale a pena Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-educacao-de-filhos-para-quem-tem-pouco-tempo-vale-a-pena-b.jpg"
+heroImage: "https://images.pexels.com/photos/3985056/pexels-photo-3985056.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "atividades educativas"

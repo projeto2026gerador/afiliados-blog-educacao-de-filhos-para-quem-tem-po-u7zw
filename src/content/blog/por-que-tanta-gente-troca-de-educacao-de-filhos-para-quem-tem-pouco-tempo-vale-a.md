@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Educação de Filhos para Quem Tem Pouco Tempo vale a pena Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Educação de Filhos para Quem Tem Pouco Tempo vale a pena Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-educacao-de-filhos-para-quem-tem-pouco-tempo-vale-a.jpg"
+heroImage: "https://images.pexels.com/photos/13804407/pexels-photo-13804407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação à distância"
   - "mudança na escola dos filhos"

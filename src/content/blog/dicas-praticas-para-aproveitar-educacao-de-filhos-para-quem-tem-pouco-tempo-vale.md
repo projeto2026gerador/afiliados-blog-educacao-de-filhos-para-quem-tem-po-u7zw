@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Educação de Filhos para Quem Tem Pouco Tempo vale a pena por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Educação de Filhos para Quem Tem Pouco Tempo vale a pena por Muito Mais Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-educacao-de-filhos-para-quem-tem-pouco-tempo-vale.jpg"
+heroImage: "https://images.pexels.com/photos/36102061/pexels-photo-36102061.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizagem em casa"

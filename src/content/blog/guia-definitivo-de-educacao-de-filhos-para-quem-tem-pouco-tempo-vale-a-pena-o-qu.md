@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Educação de Filhos para Quem Tem Pouco Tempo vale a pena: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Educação de Filhos para Quem Tem Pouco Tempo vale a pena: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-educacao-de-filhos-para-quem-tem-pouco-tempo-vale-a-pena-o-qu.jpg"
+heroImage: "https://images.pexels.com/photos/5571745/pexels-photo-5571745.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação infantil"
   - "Produtos educacionais"

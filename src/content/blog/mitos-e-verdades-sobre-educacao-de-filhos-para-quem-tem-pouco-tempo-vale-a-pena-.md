@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Educação de Filhos para Quem Tem Pouco Tempo vale a pena que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Educação de Filhos para Quem Tem Pouco Tempo vale a pena que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-educacao-de-filhos-para-quem-tem-pouco-tempo-vale-a-pena-.jpg"
+heroImage: "https://images.pexels.com/photos/5088189/pexels-photo-5088189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação Infantil"
   - "Pais Afastados"
