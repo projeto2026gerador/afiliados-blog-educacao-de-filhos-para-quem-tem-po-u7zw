@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 9 Destaques em Educação de Filhos para Quem Tem Pouco Tempo manutenção"
 description: "Ranking Atualizado: Top 9 Destaques em Educação de Filhos para Quem Tem Pouco Tempo manutenção"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-9-destaques-em-educacao-de-filhos-para-quem-tem-pouco-tem.jpg"
+heroImage: "https://images.pexels.com/photos/5088191/pexels-photo-5088191.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "parentalidade eficaz"

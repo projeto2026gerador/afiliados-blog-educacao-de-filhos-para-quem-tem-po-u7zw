@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Educação de Filhos para Quem Tem Pouco Tempo manutenção: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Educação de Filhos para Quem Tem Pouco Tempo manutenção: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-educacao-de-filhos-para-quem-tem-pouco-tempo-manutencao-ond.jpg"
+heroImage: "https://images.pexels.com/photos/4482037/pexels-photo-4482037.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "escola particular vs doméstica"

@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Educação de Filhos para Quem Tem Pouco Tempo manutenção"
 description: "Erros de Uso que Reduzem a Vida Útil de Educação de Filhos para Quem Tem Pouco Tempo manutenção"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-educacao-de-filhos-para-quem-tem-pouco-t.jpg"
+heroImage: "https://images.pexels.com/photos/8188698/pexels-photo-8188698.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "atividades educativas"

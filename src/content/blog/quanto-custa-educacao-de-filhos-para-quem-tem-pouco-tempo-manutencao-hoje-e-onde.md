@@ -2,7 +2,7 @@
 title: "Quanto Custa Educação de Filhos para Quem Tem Pouco Tempo manutenção Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Educação de Filhos para Quem Tem Pouco Tempo manutenção Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-educacao-de-filhos-para-quem-tem-pouco-tempo-manutencao-hoje-e-onde.jpg"
+heroImage: "https://images.pexels.com/photos/19773927/pexels-photo-19773927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "escola pública brasileira"

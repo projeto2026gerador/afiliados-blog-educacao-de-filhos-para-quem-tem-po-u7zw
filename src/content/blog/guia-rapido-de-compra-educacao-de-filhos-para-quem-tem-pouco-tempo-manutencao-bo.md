@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo manutenção Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Educação de Filhos para Quem Tem Pouco Tempo manutenção Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-educacao-de-filhos-para-quem-tem-pouco-tempo-manutencao-bo.jpg"
+heroImage: "https://images.pexels.com/photos/7540478/pexels-photo-7540478.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "recursos educativos digitais"

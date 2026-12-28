@@ -2,7 +2,7 @@
 title: "Alternativas a Educação de Filhos para Quem Tem Pouco Tempo manutenção: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Educação de Filhos para Quem Tem Pouco Tempo manutenção: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-educacao-de-filhos-para-quem-tem-pouco-tempo-manutencao-opcoes-ec.jpg"
+heroImage: "https://images.pexels.com/photos/19773927/pexels-photo-19773927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "opções econômicas"

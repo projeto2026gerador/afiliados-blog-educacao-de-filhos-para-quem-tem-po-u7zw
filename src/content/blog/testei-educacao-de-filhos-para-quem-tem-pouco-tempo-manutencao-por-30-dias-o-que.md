@@ -2,7 +2,7 @@
 title: "Testei Educação de Filhos para Quem Tem Pouco Tempo manutenção por 30 Dias: O Que Realmente Importa"
 description: "Descubra se o curso Educação de Filhos para Quem Tem Pouco Tempo é realmente eficaz após 30 dias de uso. Leia nossa análise detalhada e objetiva sobre os prós e contras da plataforma."
 pubDate: "2026-12-28"
-heroImage: "/images/testei-educacao-de-filhos-para-quem-tem-pouco-tempo-manutencao-por-30-dias-o-que.jpg"
+heroImage: "https://images.pexels.com/photos/8236416/pexels-photo-8236416.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação de filhos"
   - "cursos online para pais ocupados"

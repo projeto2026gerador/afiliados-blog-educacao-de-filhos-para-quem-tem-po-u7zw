@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Educação de Filhos para Quem Tem Pouco Tempo manutenção em 2026?"
 description: "Descubra se vale esperar por promoções para investir na educação dos filhos em um ano repleto de desafios e oportunidades."
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-.jpg"
+heroImage: "https://images.pexels.com/photos/7156105/pexels-photo-7156105.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação infantil"
   - "Cursos online"

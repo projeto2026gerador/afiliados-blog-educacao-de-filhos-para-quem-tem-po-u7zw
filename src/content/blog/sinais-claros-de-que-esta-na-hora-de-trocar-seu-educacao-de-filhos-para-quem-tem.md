@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Educação de Filhos para Quem Tem Pouco Tempo manutenção"
 description: "Saiba quando é hora de trocar sua educação em casa para quem tem pouco tempo e descubra as melhores opções no mercado."
 pubDate: "2026-12-28"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-educacao-de-filhos-para-quem-tem.jpg"
+heroImage: "https://images.pexels.com/photos/6565064/pexels-photo-6565064.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação em casa"
   - "cursos preparatórios"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Educação de Filhos para Quem Tem Pouco Tempo manutenção: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Educação de Filhos para Quem Tem Pouco Tempo manutenção: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-educacao-de-filhos-para-quem-tem-pouco-tempo-manutencao-o-que.jpg"
+heroImage: "https://images.pexels.com/photos/8922543/pexels-photo-8922543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "produtos educativos"
