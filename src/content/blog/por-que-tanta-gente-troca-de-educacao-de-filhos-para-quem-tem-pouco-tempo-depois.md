@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Educação de Filhos para Quem Tem Pouco Tempo Depois de Poucos Meses?"
 description: "Entenda por que tantos pais trocam de escola ou método educacional para crianças com pouco tempo depois de poucos meses. Dicas valiosas e decisões práticas."
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-educacao-de-filhos-para-quem-tem-pouco-tempo-depois.jpg"
+heroImage: "https://images.pexels.com/photos/3985030/pexels-photo-3985030.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "mudança escolar"

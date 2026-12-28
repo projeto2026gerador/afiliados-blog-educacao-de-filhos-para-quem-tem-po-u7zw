@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Educação de Filhos para Quem Tem Pouco Tempo na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Educação de Filhos para Quem Tem Pouco Tempo na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-educacao-de-filhos-para-quem-tem-pouco-tempo-na-pratica.jpg"
+heroImage: "https://images.pexels.com/photos/8923038/pexels-photo-8923038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "recursos pedagógicos online"

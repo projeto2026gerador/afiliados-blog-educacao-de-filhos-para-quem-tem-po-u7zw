@@ -2,7 +2,7 @@
 title: "Tendências de Educação de Filhos para Quem Tem Pouco Tempo em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Educação de Filhos para Quem Tem Pouco Tempo em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-educacao-de-filhos-para-quem-tem-pouco-tempo-em-2026-o-que-mudou-n.jpg"
+heroImage: "https://images.pexels.com/photos/7782888/pexels-photo-7782888.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizagem remota adaptativa"

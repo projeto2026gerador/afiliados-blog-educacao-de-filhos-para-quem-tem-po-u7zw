@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Educação de Filhos para Quem Tem Pouco Tempo: Primeiros Ajustes"
 description: "Descubra os melhores passos para aproveitar ao máximo sua educação em filhos comprada online e otimizar seu tempo. Dicas práticas e estratégias eficazes."
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-educacao-de-filhos-para-quem-tem-pouco-tempo-prime.jpg"
+heroImage: "https://images.pexels.com/photos/5621853/pexels-photo-5621853.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação online"
   - "plataforma educacional"

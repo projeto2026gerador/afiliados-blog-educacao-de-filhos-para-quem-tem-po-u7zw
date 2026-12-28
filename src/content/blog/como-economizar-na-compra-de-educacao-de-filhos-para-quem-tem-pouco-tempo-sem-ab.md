@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Educação de Filhos para Quem Tem Pouco Tempo Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Educação de Filhos para Quem Tem Pouco Tempo Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-28"
-heroImage: "/images/como-economizar-na-compra-de-educacao-de-filhos-para-quem-tem-pouco-tempo-sem-ab.jpg"
+heroImage: "https://images.pexels.com/photos/3985017/pexels-photo-3985017.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "escolas públicas"

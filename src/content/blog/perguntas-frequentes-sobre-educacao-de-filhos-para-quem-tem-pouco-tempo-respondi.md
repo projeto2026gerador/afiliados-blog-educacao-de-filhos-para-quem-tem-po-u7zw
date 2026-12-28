@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Educação de Filhos para Quem Tem Pouco Tempo Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Educação de Filhos para Quem Tem Pouco Tempo Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-educacao-de-filhos-para-quem-tem-pouco-tempo-respondi.jpg"
+heroImage: "https://images.pexels.com/photos/4173332/pexels-photo-4173332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "pais ocupados"

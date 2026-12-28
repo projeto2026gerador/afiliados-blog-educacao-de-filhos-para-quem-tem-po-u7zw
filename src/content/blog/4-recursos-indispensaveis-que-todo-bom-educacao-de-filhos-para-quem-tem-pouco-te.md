@@ -2,7 +2,7 @@
 title: "4 Recursos Indispensáveis que Todo Bom Educação de Filhos para Quem Tem Pouco Tempo Precisa Ter"
 description: "Descubra quatro recursos essenciais que vão facilitar sua vida na educação dos filhos sem sobrecarregar seu já apertado tempo."
 pubDate: "2026-12-28"
-heroImage: "/images/4-recursos-indispensaveis-que-todo-bom-educacao-de-filhos-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/5934556/pexels-photo-5934556.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "aprendizado ativo"

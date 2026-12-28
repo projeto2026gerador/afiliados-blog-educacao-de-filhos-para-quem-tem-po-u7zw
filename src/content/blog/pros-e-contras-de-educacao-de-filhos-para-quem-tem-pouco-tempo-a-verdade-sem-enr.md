@@ -2,7 +2,7 @@
 title: "Prós e Contras de Educação de Filhos para Quem Tem Pouco Tempo: A Verdade Sem Enrolação"
 description: "Prós e Contras de Educação de Filhos para Quem Tem Pouco Tempo: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-educacao-de-filhos-para-quem-tem-pouco-tempo-a-verdade-sem-enr.jpg"
+heroImage: "https://images.pexels.com/photos/18026388/pexels-photo-18026388.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Educação Domiciliar"
   - "Escolas Particulares"
